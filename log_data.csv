@@ -1,0 +1,55 @@
+message,severity
+User login successful,INFO
+Backup completed successfully,INFO
+Configuration loaded without errors,INFO
+Connection to server established,INFO
+Email sent to the user,INFO
+User profile updated successfully,INFO
+Cache refreshed successfully,INFO
+Session validated,INFO
+New user registered successfully,INFO
+System started normally,INFO
+
+Failed to load configuration file,ERROR
+Database connection failed after retries,ERROR
+File read error occurred,ERROR
+Null pointer exception in module X,ERROR
+Unable to write to system registry,ERROR
+API request failed due to server error,ERROR
+Payment service timeout occurred,ERROR
+User authentication failed unexpectedly,ERROR
+Process crashed while executing task,ERROR
+Error reading encrypted data,ERROR
+
+Disk usage warning at 90%,WARN
+High memory consumption detected,WARN
+CPU temperature nearing limit,WARN
+Network latency above threshold,WARN
+Configuration file deprecated,WARN
+Low storage space detected,WARN
+SSL certificate will expire soon,WARN
+Backup taking longer than expected,WARN
+Minor delay in message queue,WARN
+Retrying failed operation,WARN
+
+Debugging authentication module,DEBUG
+Checking configuration in debug mode,DEBUG
+Variable X has unexpected value,DEBUG
+Testing new API path in dev mode,DEBUG
+Loading mock data for debugging,DEBUG
+Request parameters logged for debugging,DEBUG
+Debug: Cache key mismatch,DEBUG
+Debug: Initialization sequence check,DEBUG
+Debug: Entering test function,DEBUG
+Debug: Validating session token,DEBUG
+
+Server shutting down unexpectedly,FATAL
+Kernel panic detected in core module,FATAL
+Critical system process terminated,FATAL
+Fatal error: memory corruption detected,FATAL
+Bootloader failed to initialize,FATAL
+Unexpected fatal crash in main service,FATAL
+Critical failure in database engine,FATAL
+Fatal exception in startup sequence,FATAL
+System halted due to fatal error,FATAL
+Fatal hardware malfunction detected,FATAL
